@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+tests/
+node_modules/
+*.tgz
+*.log
+.DS_Store
+Thumbs.db

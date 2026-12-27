@@ -1,0 +1,63 @@
+{
+  "name": "dsh-math-doc",
+  "version": "0.1.0",
+  "description": "面向大学生的 Windows DSH 插件：生成数学论文/试卷的原生 Word（公式为可编辑 OMML）并导出可搜索 PDF。 / Windows DSH plugin for university students: generate math papers and exam sheets as native Word (editable OMML formulas) and searchable PDF.",
+  "author": "alisns1",
+  "license": "MIT",
+  "homepage": "https://github.com/alisns1/dsh-math-doc#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alisns1/dsh-math-doc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alisns1/dsh-math-doc/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "python/",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "SKILL.md",
+    "LICENSE",
+    "docs/"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "math",
+    "omml",
+    "docx",
+    "latex",
+    "word",
+    "pdf",
+    "chinese"
+  ],
+  "engines": {
+    "node": ">=22.12.0",
+    "dsh": ">=0.3.0-rc.1 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.3.0-rc.1+": "compatible"
+      }
+    }
+  },
+  "scripts": {
+    "test": "node tests/smoke.mjs",
+    "test:unit": "node tests/unit.mjs",
+    "test:privacy": "node tests/privacy-scan.mjs",
+    "pack:check": "npm pack --dry-run"
+  }
+}
